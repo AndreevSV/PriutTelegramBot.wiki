@@ -18,6 +18,7 @@ _Создайте для своего бизнеса или хобби Telegram-
 + Что такое боты? Можно прочитать об этом [здесь](https://core.telegram.org/bots)
 + Ознакомиться с официальной документацией библиотеки, используемой для разработки Telegram-ботов, можно [здесь](https://core.telegram.org/bots/api)
 + Об отображении наследования сущностей в Hibernate можно почитать [здесь](https://www.baeldung.com/hibernate-inheritance)
++ Документация по Telegram Bot API [здесь](https://core.telegram.org/bots/api)
 + Библиотеки, используемые для написания Telegram-бота с web-панелью на Java:
 
 
