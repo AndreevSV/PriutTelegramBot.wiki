@@ -1,1 +1,1 @@
-[Схема таблиц и взаимосвязей в базе данных](https://disk.yandex.ru/i/LVvCfFZSyFhSZg)
+![](https://disk.yandex.ru/d/IpijTWu_q8sK7A)[Схема таблиц и взаимосвязей в базе данных](https://disk.yandex.ru/i/LVvCfFZSyFhSZg)
