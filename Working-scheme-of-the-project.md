@@ -1,0 +1,1 @@
+[Доска miro с рабочей версией структуры проекта и алгоритмом взаимосвязей](https://miro.com/welcomeonboard/bEZFVEFkRlRTQ3VHdUM0UmpZdFU3SXB2QmZsek5kb043OXVzaGtDT2NoWXJpc25mZ01IYmgyUnRzcjhCRXgzdHwzMDc0NDU3MzU4OTgxNzE4ODQ5fDI=?share_link_id=541061230181)
